@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "CinematicIntro",
+  "version": "1.0.0",
+  "author": "Alaxouche",
+  "description": "Plays a skippable cinematic over the new-game loading screen.",
+  "libraries": {
+    "clibutil": {
+      "name": "clibutil",
+      "revision": "5f845f38089c7ee92f01c000de420570b8cfee0c",
+      "repository": "https://github.com/powerof3/ClibUtil.git"
+    },
+    "commonlib": {
+      "name": "commonlib",
+      "revision": "48b17e1dea3028850adf63209f6733dbf4dcdcd7",
+      "repository": "https://github.com/alandtse/CommonLibSSE-NG.git",
+      "adapter": "source-v2"
+    },
+    "xbyak": {
+      "name": "xbyak",
+      "revision": "df112862583c2d327c1d9782fd28f53aa675f11d",
+      "repository": "https://github.com/herumi/xbyak.git"
+    }
+  },
+  "created_at": 1797163683
+}

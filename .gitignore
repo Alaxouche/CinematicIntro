@@ -1,0 +1,11 @@
+.cache/
+.vs/
+.vscode/
+.xmake/
+build/
+dist/
+*.zip
+*.7z
+compile_commands.json
+.clibdt/
+.clibdt-operation.lock

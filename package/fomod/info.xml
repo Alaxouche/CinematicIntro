@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fomod>
+	<Name>Cinematic Intro</Name>
+	<Author>Alaxouche</Author>
+	<Version>1.0.0</Version>
+	<Description>Plays a skippable cinematic over the loading screen when a new game starts, before any alternate-start RaceMenu. Requires SKSE and Address Library. SkyPrompt is optional.</Description>
+	<Groups>
+		<element>User Interface</element>
+	</Groups>
+</fomod>

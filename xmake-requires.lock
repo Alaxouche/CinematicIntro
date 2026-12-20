@@ -1,0 +1,55 @@
+{
+    __meta__ = {
+        version = "1.0"
+    },
+    ["windows|x64"] = {
+        ["cmake#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "074cab0227c7ce37d9a4249674ef0cbb47936183",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "4.5.1"
+        },
+        ["directxmath 2024.02#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "074cab0227c7ce37d9a4249674ef0cbb47936183",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "2024.02"
+        },
+        ["directxtk 24.2.0#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "074cab0227c7ce37d9a4249674ef0cbb47936183",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "24.2.0"
+        },
+        ["imgui v1.92.9#9b8c912a"] = {
+            repo = {
+                branch = "master",
+                commit = "074cab0227c7ce37d9a4249674ef0cbb47936183",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v1.92.9"
+        },
+        ["ninja#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "074cab0227c7ce37d9a4249674ef0cbb47936183",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v1.13.2"
+        },
+        ["spdlog v1.16.0#09c8c173"] = {
+            repo = {
+                branch = "master",
+                commit = "074cab0227c7ce37d9a4249674ef0cbb47936183",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v1.16.0"
+        }
+    }
+}

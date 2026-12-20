@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Cinematic Intro</moduleName>
+	<requiredInstallFiles>
+		<folder source="core" destination="" />
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Options">
+			<optionalFileGroups order="Explicit">
+				<group name="Skip prompt" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Built-in prompt">
+							<description>A "Hold to skip" prompt drawn by Cinematic Intro in the bottom-right corner. No other mod needed. Text, key, size and font are set in SKSE\Plugins\CinematicIntro.ini.</description>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Recommended" />
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="SKSE\Plugins\SkyPrompt.dll" state="Active" />
+											</dependencies>
+											<type name="Optional" />
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="SkyPrompt">
+							<description>Uses SkyPrompt for the skip prompt, with its key icons and a bottom-right theme. Requires SkyPrompt. SkyPrompt does not draw during loading screens, so the prompt appears once the game has loaded. If SkyPrompt is missing at runtime, the built-in prompt is used.</description>
+							<files>
+								<folder source="skyprompt" destination="" />
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional" />
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="SKSE\Plugins\SkyPrompt.dll" state="Active" />
+											</dependencies>
+											<type name="Recommended" />
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Video" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Included video">
+							<description>Installs the video shipped with this archive in Data\Video\CinematicIntro.</description>
+							<files>
+								<folder source="video" destination="" />
+							</files>
+							<typeDescriptor>
+								<type name="Recommended" />
+							</typeDescriptor>
+						</plugin>
+						<plugin name="No video">
+							<description>Installs no video. Put your own .mp4 in Data\Video\CinematicIntro (several files are picked at random), or point sVideo in CinematicIntro.ini at a file.</description>
+							<typeDescriptor>
+								<type name="Optional" />
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

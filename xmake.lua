@@ -10,7 +10,7 @@ includes(path.join(commonlib, 'xmake.lua'))
 
 set_project('CinematicIntro')
 set_version(os.getenv('CLIBDT_PROJECT_VERSION') or '1.0.0')
-set_license('MIT')
+set_license('GPL-3.0')
 
 set_languages('c++23')
 set_warnings('allextra')

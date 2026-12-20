@@ -47,6 +47,11 @@ SkyPrompt option, video option) and copies an installed layout into the mod
 folder. `-NoBuild` reuses the last ClibDT artifact. The video defaults to
 `D:\Code\backups\CinematicIntro\media\Intro.mp4` (`-Video <file>`).
 
+## License
+
+Cinematic Intro is licensed under the GNU General Public License v3.0, see
+`LICENSE`. The third-party parts below keep their own licenses.
+
 ## Third-party
 
 - `include/SkyPrompt/API.hpp`: SkyPrompt API, MIT, A. Ege Yilmaz.
